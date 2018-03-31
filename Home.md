@@ -1,4 +1,4 @@
-Welcome to the PyCraft wiki!
+# Welcome to the PyCraft wiki!
 
 Setup on Windows
 ====
