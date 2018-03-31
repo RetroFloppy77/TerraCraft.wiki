@@ -1,6 +1,6 @@
 # Welcome to the PyCraft wiki!
 
-Setup on Windows
+### Setup on Windows
 ====
 1. Install Python 3.6+ http://python.org
 2. Install the last version of Pyglet: pip install pyglet
@@ -8,7 +8,7 @@ Setup on Windows
 4. Run `python main.py`
 5. Profit!
 
-Setup on Mac OS X 10.8
+### Setup on Mac OS X 10.8
 ===
 You need to run this with Python 3.6+ on OS X:
 
@@ -18,7 +18,7 @@ You need to run this with Python 3.6+ on OS X:
 4. cd into the directory then:
 5. arch -i386 /usr/bin/python3.6 main.py
 
-Setup on Linux (Ubuntu, Mint, etc.)
+### Setup on Linux (Ubuntu, Mint, etc.)
 ===
 
 1. `sudo pip3 install pyglet`
