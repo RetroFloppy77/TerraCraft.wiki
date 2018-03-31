@@ -24,3 +24,7 @@ You need to run this with Python 3.6+ on OS X:
 1. `git clone https://github.com/XenonCoder/PyCraft.git
 1. `cd PyCraft`
 1. `python main.py`
+
+### Pyglet documentation
+
+[Docs](https://pyglet.readthedocs.io/en/pyglet-1.3-maintenance/index.html)
