@@ -23,7 +23,7 @@ You need to run this with Python 3.6+ on OS X:
 1. `sudo pip3 install pyglet`
 1. `git clone https://github.com/XenonCoder/TerraCraft.git
 1. `cd TerraCraft`
-1. `python main.py`
+1. `python3 main.py`
 
 ### Pyglet documentation
 
