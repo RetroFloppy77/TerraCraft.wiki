@@ -21,7 +21,7 @@ You need to run this with Python 3.6+ on OS X:
 ### Setup on Linux (Ubuntu, Mint, etc.)
 
 1. `sudo pip3 install pyglet`
-1. `git clone https://github.com/XenonCoder/TerraCraft.git
+1. `git clone https://github.com/XenonCoder/TerraCraft.git`
 1. `cd TerraCraft`
 1. `python3 main.py`
 
