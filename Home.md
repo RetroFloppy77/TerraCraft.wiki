@@ -14,7 +14,7 @@ You need to run this with Python 3.6+ on OS X:
 
 1. `sudo easy_install pip`
 2. `sudo pip install pyglet`
-3. Clone the repository with git clone https://github.com/XenonCoder/TerraCraft.git
+3. Clone the repository with `git clone https://github.com/XenonCoder/TerraCraft.git`
 4. cd into the directory then:
 5. `arch -i386 /usr/bin/python3.6 main.py`
 
