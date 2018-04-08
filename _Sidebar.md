@@ -5,6 +5,6 @@
 ### Contribute:
   - [[Conventions and workflow]]
 
-### Text editor and IDE recommended:
+### Text editor and IDE:
   - [[PyCharm]]
   - [[Visual Studio Code]]
