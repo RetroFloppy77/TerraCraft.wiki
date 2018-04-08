@@ -3,8 +3,8 @@
 ### Setup on Windows
 
 1. Install Python 3.6+ http://python.org
-2. Install the last version of Pyglet: pip install pyglet
-3. git clone https://github.com/XenonCoder/TerraCraft.git
+2. Install the last version of Pyglet: `pip install pyglet`
+3. `git clone https://github.com/XenonCoder/TerraCraft.git`
 4. Run `python main.py`
 5. Profit!
 
