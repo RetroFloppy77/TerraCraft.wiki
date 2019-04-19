@@ -1,1 +1,1 @@
-You have a problem? do you want to collaborate? do you have any new ideas? [**Report here!**](https://github.com/XenonCoder/TerraCraft/issues)
+You have a problem? do you want to collaborate? do you have any new ideas? [**Report here!**](https://github.com/XenonLab-Studio/TerraCraft/issues)
